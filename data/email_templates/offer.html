@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <body style="font-family: Arial, sans-serif; color: #1f2937; line-height: 1.7;">
+    <p>{{ candidate_name or "候选人" }}，你好：</p>
+    <p>很高兴通知你，你已经通过 {{ company_name or "本次招聘" }} 的综合评估。我们希望向你发出正式录用邀请。</p>
+    <ul>
+      <li>职位：{{ position_title or "目标岗位" }}</li>
+      <li>预计入职日期：{{ start_date or "待确认" }}</li>
+      <li>薪酬信息：{{ base_salary or "请见正式 Offer" }}</li>
+    </ul>
+    <p>如你愿意继续推进，请直接回复确认，我们会发送完整 Offer 文件供你审阅。</p>
+    <p>祝好，<br>{{ company_name or "招聘团队" }}</p>
+  </body>
+</html>
+

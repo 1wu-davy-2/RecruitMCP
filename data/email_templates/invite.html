@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <body style="font-family: Arial, sans-serif; color: #1f2937; line-height: 1.7;">
+    <p>{{ candidate_name }}，你好：</p>
+    <p>感谢你参与 <strong>{{ company_name or "招聘流程" }}</strong>。结合你的背景，我们希望邀请你参加下一轮面试。</p>
+    <ul>
+      <li>面试岗位：{{ position_title or "目标岗位" }}</li>
+      <li>面试时间：{{ interview_time }}</li>
+      <li>面试形式：{{ interview_type }}</li>
+      <li>面试官：{{ interviewer_name or "待确认" }}</li>
+      <li>面试地点/方式：{{ meeting_location or "将另行通知" }}</li>
+    </ul>
+    {% if calendar_event_link %}
+    <p>日历链接：<a href="{{ calendar_event_link }}">{{ calendar_event_link }}</a></p>
+    {% endif %}
+    <p>如时间不便，也欢迎直接回复这封邮件，我们会尽快协调。</p>
+    <p>祝好，<br>{{ company_name or "招聘团队" }}</p>
+  </body>
+</html>
+

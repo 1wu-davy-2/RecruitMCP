@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=70.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recruitmcp"
+version = "0.1.0"
+description = "RecruitMCP - an MCP server that turns Claude into an intelligent HR assistant."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+  {name = "OpenAI Codex"}
+]
+dependencies = [
+  "aiosqlite>=0.21.0",
+  "Jinja2>=3.1.6",
+  "mcp[cli]>=1.27.0,<2.0.0",
+  "openpyxl>=3.1.5",
+  "pandas>=2.3.0",
+  "pdfplumber>=0.11.7",
+  "pydantic>=2.11.0",
+  "pydantic-settings>=2.8.0",
+  "PyMuPDF>=1.26.0",
+  "python-dateutil>=2.9.0.post0",
+  "python-docx>=1.2.0",
+  "reportlab>=4.4.0",
+  "SQLAlchemy>=2.0.40",
+  "uvicorn>=0.35.0",
+  "httpx>=0.28.1",
+  "google-api-python-client>=2.170.0",
+  "google-auth-httplib2>=0.2.0",
+  "google-auth-oauthlib>=1.2.2",
+  "email-validator>=2.2.0"
+]
+
+[project.scripts]
+recruitmcp = "main:main"
+
+[tool.setuptools]
+py-modules = ["main", "config", "database"]
+
+[tool.setuptools.packages.find]
+include = ["tools*", "models*", "utils*"]
+
